@@ -94,3 +94,36 @@ Sat Mar 21 11:12:14 PM UTC 2026:
  tests:  4|1
 total_score: 50/70
 4dc3b51
+Sat Mar 21 11:18:49 PM UTC 2026: 
+ exercises.c | 10 ++++++++--
+ 1 file changed, 8 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:122:15: error: ‘pila’ undeclared (first use in this function)
+  122 |          push(pila, cadena[i]);
+      |               ^~~~
+exercises.c:122:15: note: each undeclared identifier is reported only once for each function it appears in
+exercises.c:122:27: error: passing argument 2 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+  122 |          push(pila, cadena[i]);
+      |                     ~~~~~~^~~
+      |                           |
+      |                           char
+In file included from exercises.c:7:
+stack.h:11:31: note: expected ‘void *’ but argument is of type ‘char’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |                         ~~~~~~^~~~
+exercises.c:126:26: error: initialization of ‘char *’ from ‘char’ makes pointer from integer without a cast [-Wint-conversion]
+  126 |          char *primero = *(char*)pop(pilaAux);
+      |                          ^
+exercises.c:127:43: error: comparison between pointer and integer [-Werror]
+  127 |          if ((cadena[i] == '}' && primero == '{') || (cadena[i] == ']' && primero == '[') || (cadena[i] == ')' && primero == '('))return 0;
+      |                                           ^~
+exercises.c:127:83: error: comparison between pointer and integer [-Werror]
+  127 |          if ((cadena[i] == '}' && primero == '{') || (cadena[i] == ']' && primero == '[') || (cadena[i] == ')' && primero == '('))return 0;
+      |                                                                                   ^~
+exercises.c:127:123: error: comparison between pointer and integer [-Werror]
+  127 |          if ((cadena[i] == '}' && primero == '{') || (cadena[i] == ']' && primero == '[') || (cadena[i] == ')' && primero == '('))return 0;
+      |                                                                                                                           ^~
+cc1: all warnings being treated as errors
+42592c1
