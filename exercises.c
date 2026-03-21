@@ -58,7 +58,7 @@ retorne la suma de sus elementos.
 */
 int sumaLista(List *L) {
    int suma = 0;
-   int *firstlista = (int*)first(lista);
+   int *firstlista = (int*)first(L);
    while(firstlista == NULL){
       suma += *firslista;
       firstlista = next(L);
