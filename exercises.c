@@ -76,7 +76,7 @@ posiciona en el elemento anterior.
 */
 
 void eliminaElementos(List*L, int elem){
-   int* firstlista = first(lista);
+   int* firstlista = first(L);
    while(firstlista != NULL){
       if (elem == (*firstlista))popCurrent(L);
       firstlista = next(L);
