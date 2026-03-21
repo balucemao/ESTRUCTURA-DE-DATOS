@@ -35,3 +35,15 @@ exercises.c:63:16: error: ‘firslista’ undeclared (first use in this function
       |                firstlista
 exercises.c:63:16: note: each undeclared identifier is reported only once for each function it appears in
 c087932
+Sat Mar 21 10:50:20 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘sumaLista’:
+exercises.c:63:16: error: ‘firslista’ undeclared (first use in this function); did you mean ‘firstlista’?
+   63 |       suma += *firslista;
+      |                ^~~~~~~~~
+      |                firstlista
+exercises.c:63:16: note: each undeclared identifier is reported only once for each function it appears in
+10e3263
