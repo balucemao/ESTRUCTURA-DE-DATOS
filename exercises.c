@@ -119,7 +119,7 @@ int parentesisBalanceados(char *cadena) {
    Stack *pilaAux = create_stack(); 
    for (int i= 0; cadena[i] != '\0'; i++){
       if (cadena[i] == '{' || cadena[i] == '[' || cadena[i] == '('){
-         push(pila, &cadena[i]);
+         push(pilaAux, &cadena[i]);
       }
       else {
          if (top(pilaAux) == NULL)return 0;
