@@ -46,7 +46,7 @@ List* crea_lista() {
    for (int i = 1; i <= 10; i++){
       int* num = malloc(sizeof(int));
       *num = i;
-      push(L, num);
+      pushBack(L, num);
    }
    return L;
 }
@@ -91,6 +91,21 @@ Puedes usar una pila auxiliar.
 */
 
 void copia_pila(Stack* P1, Stack* P2) {
+   Stack *pilaAux = create_stack();
+   void *aux = top(P1);
+   while(aux != NULL){
+      push(pilaAux, aux);
+      pop(P1);
+      aux = top(P1);
+   }
+   aux = top(pilaAux);
+   while(aux != NULL){
+      push(P1, aux);
+      push(P2, aux);
+      pop(pilaAux);
+      aux = pop(pilaAux);
+   }
+
 }
 
 /*
