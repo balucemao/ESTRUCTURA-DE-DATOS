@@ -47,3 +47,9 @@ exercises.c:63:16: error: ‘firslista’ undeclared (first use in this function
       |                firstlista
 exercises.c:63:16: note: each undeclared identifier is reported only once for each function it appears in
 10e3263
+Sat Mar 21 10:50:35 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  1|4
+total_score: 10/70
+4eb491c
