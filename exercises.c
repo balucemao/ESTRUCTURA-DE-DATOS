@@ -123,7 +123,7 @@ int parentesisBalanceados(char *cadena) {
       }
       else {
          if (top(pilaAux) == NULL)return 0;
-         char *primero = *(char*)pop(pilaAux);
+         char *primero = (char*)pop(pilaAux);
          if ((cadena[i] == '}' && primero == '{') || (cadena[i] == ']' && primero == '[') || (cadena[i] == ')' && primero == '('))return 0;
       }
    }
